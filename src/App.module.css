@@ -1,0 +1,4 @@
+.app { position:relative; min-height:100vh; overflow-x:hidden; padding-bottom:40px; }
+.loader { width:140px; height:140px; border-radius:18px; display:flex; align-items:center; justify-content:center; background:linear-gradient(90deg,var(--accent1),var(--accent3)); box-shadow:0 20px 60px rgba(124,58,237,0.18); }
+.loader .logo{font-weight:800;color:#041025;padding:18px;border-radius:10px;font-size:28px; }
+.brand{font-weight:700;font-size:1.05rem;}

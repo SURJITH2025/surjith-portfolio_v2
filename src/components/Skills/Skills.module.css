@@ -1,0 +1,8 @@
+.skills h3{margin-top:0;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px;}
+.skillCard{padding:12px;border-radius:12px;background:linear-gradient(90deg,rgba(255,255,255,0.01),rgba(255,255,255,0.02));transition:transform .18s ease, box-shadow .18s ease;cursor:default;}
+.skillCard:hover{transform:translateY(-6px);box-shadow:0 20px 50px rgba(124,58,237,0.08);}
+.title{display:flex;gap:12px;align-items:center;margin-bottom:8px;}
+.icon{width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:linear-gradient(90deg,var(--accent1),var(--accent2));font-weight:700;}
+.bar{height:10px;background:rgba(255,255,255,0.03);border-radius:8px;overflow:hidden;}
+.fill{height:100%;background:linear-gradient(90deg,var(--accent2),var(--accent3));transition:width .6s ease;}
